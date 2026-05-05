@@ -1,0 +1,7 @@
+.env
+.vscode/
+target/
+hive_data/
+mr_data/
+data/NASA_access_log_Aug95
+data/NASA_access_log_Jul95
