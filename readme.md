@@ -131,12 +131,4 @@ Check the `output/` directory or your PostgreSQL `query_metrics` table for the p
 - `docker-compose.yml`: Infrastructure-as-Code for the database cluster.
 - `data/nasa_analytics.sql`: SQL schema for metrics and reporting.
 
----
-## 👥 Contributors
-- **Rutul Patel** (IMT2022021)
-- **Tanish Pathania** (IMT2022049)
-- **Mohit Naik** (IMT2022076)
-- **Ananthakrishna K** (IMT2022086)
 
----
-**Developed as part of the NoSQL Database Systems Course.** 🚀
