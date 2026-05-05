@@ -1,6 +1,6 @@
 
 
-# 🚀 NASA Cosmic Log ETL: A Multi-Engine NoSQL Benchmark
+# 🚀 AstroPipe: Multi-Paradigm Distributed ETL & NoSQL Benchmarking Framework 
 
 [![Java](https://img.shields.io/badge/Java-1.8-orange.svg)](https://www.oracle.com/java/)
 [![Docker](https://img.shields.io/badge/Docker-Enabled-blue.svg)](https://www.docker.com/)
